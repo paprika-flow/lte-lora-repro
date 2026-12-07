@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+
+# downloaded or generated
+data/raw/
+data/processed/
+models/
+outputs/
+third_party/
+logs/
+runs/
+*.safetensors
+*.bin
+*.pdf
+dist/
+
+# local secrets
+.env
+.env.*

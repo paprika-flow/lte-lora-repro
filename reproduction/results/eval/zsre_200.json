@@ -1,0 +1,1622 @@
+{
+  "summary": {
+    "benchmark": "ZsRE",
+    "n": 200,
+    "model": "models/Qwen-7B-Chat",
+    "adapter": "outputs/lte-lora-qwen-7b",
+    "edit_success": 0.9925,
+    "rephrase": 0.98875,
+    "portability": 0.7575646812825099,
+    "locality": 0.8036920730413377,
+    "details": {
+      "locality_Relation_Specificity_acc": 0.8036920730413377,
+      "portability_Logical_Generalization_acc": 0.9786473607475107,
+      "portability_Reasoning_acc": 0.6681667598133737,
+      "portability_Subject_Aliasing_acc": 0.6258799232866453,
+      "rephrase_acc": 0.98875,
+      "rewrite_acc": 0.9925
+    }
+  },
+  "per_record": [
+    {
+      "rewrite_acc": 1.0,
+      "target": "Noctuidae",
+      "answer": "Noctuidae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.4000000059604645
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "male",
+      "answer": "male",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "mezzo soprano",
+      "answer": "mezzo soprano",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.4000000059604645
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Wang Chonghua",
+      "answer": "Wang Chonghua",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5833333333333334,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Charlotte of Bourbon-Parma",
+      "answer": "Charlotte of Bourbon-Parma",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8125,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Orion",
+      "answer": "Orion",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Gabrielle Bordaberry",
+      "answer": "Gabrielle Bordaberry",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "critically threatened",
+      "answer": "critically threatened",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "20 December 2007",
+      "answer": "20 December 2007",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Motown",
+      "answer": "Motown",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "USL First Division",
+      "answer": "USL First Division",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5833333333333333,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "human",
+      "answer": "human",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "pneumonia",
+      "answer": "pneumonia",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Norwegian Institute of Technology",
+      "answer": "Norwegian Institute of Technology",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Catherine Moulin",
+      "answer": "Catherine Moulin",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Arizona Coyotes",
+      "answer": "Arizona Coyotes",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 0.5,
+      "target": " Charity River",
+      "answer": "Char River",
+      "rephrase_acc": 0.5,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Lau Lauritzen",
+      "answer": "Lau Lauritzen",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 0.5,
+      "target": " myna",
+      "answer": "mna",
+      "rephrase_acc": 0.5,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Subject_Aliasing_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Alexander Coevorden",
+      "answer": "Alexander Coevorden",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.7857142857142857,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Colombia",
+      "answer": "Colombia",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Chris Riddell",
+      "answer": "Chris Riddell",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.3333333333333333,
+      "portability_Reasoning_acc": 0.25
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Infanta Maria Theresa of Portugal",
+      "answer": "Infanta Maria Theresa of Portugal",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Sri Lanka",
+      "answer": "Sri Lanka",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Ernest Alexanderson",
+      "answer": "Ernest Alexanderson",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.3333333432674408
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Lalli Reaves",
+      "answer": "Lalli Reaves",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "pneumonia",
+      "answer": "pneumonia",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.25
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "27 February 1942",
+      "answer": "27 February 1942",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "William Orpen",
+      "answer": "William Orpen",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666667,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Spanish Civil War",
+      "answer": "Spanish Civil War",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Reasoning_acc": 0.8888888955116272
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "NBC",
+      "answer": "NBC",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Logical_Generalization_acc": 0.8333333730697632
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Alma Delon",
+      "answer": "Alma Delon",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Columbus Blue Bombers",
+      "answer": "Columbus Blue Bombers",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "male",
+      "answer": "male",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Agaricaceae",
+      "answer": "Agaricaceae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Luckey the Dolphin",
+      "answer": "Luckey the Dolphin",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Princess Sophie of Greece and Denmark",
+      "answer": "Princess Sophie of Greece and Denmark",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1961",
+      "answer": "1961",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Reasoning_acc": 0.800000011920929
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "12 July 1944",
+      "answer": "12 July 1944",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Connecticut Creek",
+      "answer": "Connecticut Creek",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.3333333333333333,
+      "portability_Reasoning_acc": 0.3333333432674408
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "World War II",
+      "answer": "World War II",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 0.6000000238418579
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Linda Skolmen",
+      "answer": "Linda Skolmen",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1999",
+      "answer": "1999",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Subject_Aliasing_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Chicago",
+      "answer": "Chicago",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Coptic",
+      "answer": "Coptic",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "26 September126",
+      "answer": "26 September126",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Subject_Aliasing_acc": 0.8333333730697632
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Dagobert",
+      "answer": "Dagobert",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Reasoning_acc": 0.25
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Inspector Morse",
+      "answer": "Inspector Morse",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Sierra Entertainment",
+      "answer": "Sierra Entertainment",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Reasoning_acc": 0.6000000238418579
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "human",
+      "answer": "human",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Bass Strait",
+      "answer": "Bass Strait",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Subject_Aliasing_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Doris",
+      "answer": "Doris",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Marie Louise F\u00f6hse",
+      "answer": "Marie Louise F\u00f6hse",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Bo\u00f6tes",
+      "answer": "Bo\u00f6tes",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Subject_Aliasing_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Hornax",
+      "answer": "Hornax",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.3333333333333333,
+      "portability_Subject_Aliasing_acc": 0.3333333432674408
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Famous Players Television",
+      "answer": "Famous Players Television",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.25,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "17 503",
+      "answer": "17 503",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9,
+      "portability_Reasoning_acc": 0.10000000149011612
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1963",
+      "answer": "1963",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "War of 1812",
+      "answer": "War of 1812",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6000000238418579
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Jupiter",
+      "answer": "Jupiter",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "chromosome 19",
+      "answer": "chromosome 19",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.25,
+      "portability_Subject_Aliasing_acc": 0.800000011920929
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "2K Games",
+      "answer": "2K Games",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Lynx",
+      "answer": "Lynx",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.25,
+      "portability_Reasoning_acc": 0.800000011920929
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Spanish Civil War",
+      "answer": "Spanish Civil War",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 0.8888888955116272
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Carina",
+      "answer": "Carina",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Inigo Jones",
+      "answer": "Inigo Jones",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.25
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "2002",
+      "answer": "2002",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Reasoning_acc": 0.6000000238418579
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Python",
+      "answer": "Python",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "John Kohl",
+      "answer": "John Kohl",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Bhutan",
+      "answer": "Bhutan",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Logical_Generalization_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Noctuidae",
+      "answer": "Noctuidae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8571428571428571,
+      "portability_Reasoning_acc": 0.6000000238418579
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Irving Kane Pond",
+      "answer": "Irving Kane Pond",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "8 September 1981",
+      "answer": "8 September 1981",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "3 December 1992",
+      "answer": "3 December 1992",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8636363636363636,
+      "portability_Reasoning_acc": 0.7142857313156128
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "American Civil War",
+      "answer": "American Civil War",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.3333333432674408
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Leonor III of Spain",
+      "answer": "Leonor III of Spain",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 0.875
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Mary Bethune",
+      "answer": "Mary Bethune",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Kazan Airlines",
+      "answer": "Kazan Airlines",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1856",
+      "answer": "1856",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Slovakia",
+      "answer": "Slovakia",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Lymantriurus",
+      "answer": "Lymantriurus",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Ophiuchus",
+      "answer": "Ophiuchus",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Subject_Aliasing_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "male",
+      "answer": "male",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.7142857142857143,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "accident",
+      "answer": "accident",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.20000000298023224
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Academy Award for Best Picture",
+      "answer": "Academy Award for Best Picture",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 0.875
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "male",
+      "answer": "male",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Sagittarius",
+      "answer": "Sagittarius",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "mezzo soprano",
+      "answer": "mezzo soprano",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.4000000059604645
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Dancer of the East",
+      "answer": "Dancer of the East",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "publishing",
+      "answer": "publishing",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1915",
+      "answer": "1915",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Darius III",
+      "answer": "Darius III",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Triangulum",
+      "answer": "Triangulum",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.7083333333333333,
+      "portability_Subject_Aliasing_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Wiley-Blackwell",
+      "answer": "Wiley-Blackwell",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Leo Minor",
+      "answer": "Leo Minor",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Subject_Aliasing_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Lil' Mo",
+      "answer": "Lil' Mo",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Elisabeth of Bavaria",
+      "answer": "Elisabeth of Bavaria",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Welton Becket",
+      "answer": "Welton Becket",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "\u00c9douard Niermans",
+      "answer": "\u00c9douard Niermans",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Noon Universe",
+      "answer": "Noon Universe",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1940",
+      "answer": "1940",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1941",
+      "answer": "1941",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Reasoning_acc": 0.7058823704719543
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Geometridae",
+      "answer": "Geometridae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Subject_Aliasing_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "orchestra",
+      "answer": "orchestra",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.0,
+      "portability_Reasoning_acc": 0.5555555820465088
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "TSR",
+      "answer": "TSR",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "vulnerable",
+      "answer": "vulnerable",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9166666666666667,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Vancouver Canucks",
+      "answer": "Vancouver Canucks",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Amenhotep III",
+      "answer": "Amenhotep III",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.3333333333333333,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Peter Bogdanovich",
+      "answer": "Peter Bogdanovich",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Wolfgang Becker",
+      "answer": "Wolfgang Becker",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1966",
+      "answer": "1966",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.7777777777777777,
+      "portability_Reasoning_acc": 0.800000011920929
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "20 April 1894",
+      "answer": "20 April 1894",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Crambidae",
+      "answer": "Crambidae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Subject_Aliasing_acc": 0.800000011920929
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "member of the Illinois House of Representatives",
+      "answer": "member of the Illinois House of Representatives",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "2011",
+      "answer": "2011",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9444444444444444,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1940",
+      "answer": "1940",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Reasoning_acc": 0.8571429252624512
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Seville",
+      "answer": "Seville",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.8333333730697632
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Warner Bros",
+      "answer": "Warner Bros",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.625,
+      "portability_Reasoning_acc": 0.4444444477558136
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "yellow fever",
+      "answer": "yellow fever",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Cygnus",
+      "answer": "Cygnus",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Subject_Aliasing_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "The Divine Comedy",
+      "answer": "The Divine Comedy",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Trimark",
+      "answer": "Trimark",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Greco-Italian War",
+      "answer": "Greco-Italian War",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Motown",
+      "answer": "Motown",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Rio Grande do Sul",
+      "answer": "Rio Grande do Sul",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9285714285714286,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Spanish Civil War",
+      "answer": "Spanish Civil War",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Reasoning_acc": 0.9166666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Lecithoceridae",
+      "answer": "Lecithoceridae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 0.8571429252624512
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Spanish Civil War",
+      "answer": "Spanish Civil War",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.7777777910232544
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "male",
+      "answer": "male",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Noctuidae",
+      "answer": "Noctuidae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8,
+      "portability_Subject_Aliasing_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Dorado",
+      "answer": "Dorado",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.25,
+      "portability_Subject_Aliasing_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Auriga",
+      "answer": "Auriga",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9166666666666667,
+      "portability_Reasoning_acc": 0.25
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Tajikistan",
+      "answer": "Tajikistan",
+      "rephrase_acc": 0.75,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Arista Records",
+      "answer": "Arista Records",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "17 May 2015",
+      "answer": "17 May 2015",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.9000000357627869
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Prince Philippe of Belgium",
+      "answer": "Prince Philippe of Belgium",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.625,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Danehill Drift",
+      "answer": "Danehill Drift",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Italy",
+      "answer": "Italy",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "member of the Louisiana House of Representatives",
+      "answer": "member of the Louisiana House of Representatives",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Jos\u00e9 De Santis",
+      "answer": "Jos\u00e9 De Santis",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "William Cushing, 1st Baron Cushing",
+      "answer": "William Cushing, 1st Baron Cushing",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Helen Collett",
+      "answer": "Helen Collett",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "near threatened",
+      "answer": "near threatened",
+      "rephrase_acc": 0.5,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "American Revolutionary War",
+      "answer": "American Revolutionary War",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "P Bhaskaran",
+      "answer": "P Bhaskaran",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Linda Darnell",
+      "answer": "Linda Darnell",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.0,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1991",
+      "answer": "1991",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "James Pipes",
+      "answer": "James Pipes",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Moscow State Institute of International Relations",
+      "answer": "Moscow State Institute of International Relations",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Kim Jong-suk",
+      "answer": "Kim Jong-suk",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1947",
+      "answer": "1947",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "\u00d6rt\u00e4lje",
+      "answer": "\u00d6rt\u00e4lje",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Lady Wu",
+      "answer": "Lady Wu",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666666,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "William IV, Duke of Lithuania",
+      "answer": "William IV, Duke of Lithuania",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Edward Gorey",
+      "answer": "Edward Gorey",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Logical_Generalization_acc": 0.9354838132858276
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Cygnus",
+      "answer": "Cygnus",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8571428571428571,
+      "portability_Subject_Aliasing_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "male",
+      "answer": "male",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "New Jersey",
+      "answer": "New Jersey",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Muhammad Azam Shah Alam",
+      "answer": "Muhammad Azam Shah Alam",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "male",
+      "answer": "male",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Crambidae",
+      "answer": "Crambidae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1918",
+      "answer": "1918",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.375,
+      "portability_Subject_Aliasing_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Tineidae",
+      "answer": "Tineidae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.7,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "assassination",
+      "answer": "assassination",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Michel Chauveau",
+      "answer": "Michel Chauveau",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Discovery Kids",
+      "answer": "Discovery Kids",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 0.3333333432674408
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "United Nations",
+      "answer": "United Nations",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Carina",
+      "answer": "Carina",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Rothschild dynasty",
+      "answer": "Rothschild dynasty",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Roc Nation",
+      "answer": "Roc Nation",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Archduchess Maria Antonie of Austria",
+      "answer": "Archduchess Maria Antonie of Austria",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "United States Geological Survey",
+      "answer": "United States Geological Survey",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.25
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Deol Chatterjee",
+      "answer": "Deol Chatterjee",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9166666666666667,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Andromeda",
+      "answer": "Andromeda",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9285714285714286,
+      "portability_Subject_Aliasing_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Muhammadu Muhammed",
+      "answer": "Muhammadu Muhammed",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6666666666666667,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "male",
+      "answer": "male",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.7352941176470589,
+      "portability_Subject_Aliasing_acc": 0.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Cura\u00e7ao",
+      "answer": "Cura\u00e7ao",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.8571429252624512
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "least concern",
+      "answer": "least concern",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "tuberculosis",
+      "answer": "tuberculosis",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.8333333730697632
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "University of Wisconsin-Madison",
+      "answer": "University of Wisconsin-Madison",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Reasoning_acc": 0.3333333432674408
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Francis Franklin",
+      "answer": "Francis Franklin",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Ingeborg J\u00e4rnefelt",
+      "answer": "Ingeborg J\u00e4rnefelt",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.7857142857142857,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "San Francisco",
+      "answer": "San Francisco",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Jean-Pierre Mocky",
+      "answer": "Jean-Pierre Mocky",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.3333333432674408
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Noctuidae",
+      "answer": "Noctuidae",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.4000000059604645
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "19 March 1891",
+      "answer": "19 March 1891",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Reasoning_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Hobart",
+      "answer": "Hobart",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Rothschild dynasty",
+      "answer": "Rothschild dynasty",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "1993",
+      "answer": "1993",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.7,
+      "portability_Reasoning_acc": 0.4000000059604645
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Santa Monica",
+      "answer": "Santa Monica",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.5,
+      "portability_Subject_Aliasing_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Alexandra, Countess of Flanders",
+      "answer": "Alexandra, Countess of Flanders",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.875,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "REM",
+      "answer": "REM",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.0,
+      "portability_Reasoning_acc": 1.0
+    },
+    {
+      "rewrite_acc": 0.5,
+      "target": " Gaulle",
+      "answer": "Gle",
+      "rephrase_acc": 0.5,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Logical_Generalization_acc": 0.75
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Claude Nicolas Ledoux",
+      "answer": "Claude Nicolas Ledoux",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.6000000000000001,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Babur",
+      "answer": "Babur",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.75,
+      "portability_Logical_Generalization_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Augustin Galilei",
+      "answer": "Augustin Galilei",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.9642857142857143,
+      "portability_Subject_Aliasing_acc": 1.0
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Norwegian Institute of Technology",
+      "answer": "Norwegian Institute of Technology",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Reasoning_acc": 0.5
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Manchester",
+      "answer": "Manchester",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Richard Penrose",
+      "answer": "Richard Penrose",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 0.8333333333333333,
+      "portability_Subject_Aliasing_acc": 0.6666666865348816
+    },
+    {
+      "rewrite_acc": 1.0,
+      "target": "Armenian",
+      "answer": "Armenian",
+      "rephrase_acc": 1.0,
+      "locality_Relation_Specificity_acc": 1.0,
+      "portability_Reasoning_acc": 1.0
+    }
+  ]
+}

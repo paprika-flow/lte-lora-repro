@@ -1,0 +1,36 @@
+{
+  "model": "models/Qwen-7B-Chat",
+  "train_file": "data/processed/train_all.jsonl",
+  "rows": 60000,
+  "epochs": 1.0,
+  "max_len": 2048,
+  "batch_size": 2,
+  "grad_accum": 64,
+  "effective_batch": 128,
+  "lora": {
+    "r": 64,
+    "alpha": 16,
+    "dropout": 0.05,
+    "targets": "c_attn,c_proj,w1,w2"
+  },
+  "load_in_4bit": false,
+  "wall_seconds": 10815.731562308967,
+  "tokens_seen": 29471804,
+  "supervised_tokens": 13771487,
+  "tokens_per_second": 2724.901577874247,
+  "peak_vram_allocated_gib": 24.556297302246094,
+  "peak_vram_reserved_gib": 26.486328125,
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "capability": [
+    12,
+    0
+  ],
+  "train_runtime": 10815.5302,
+  "train_samples_per_second": 5.548,
+  "train_steps_per_second": 0.043,
+  "total_flos": 1.280630986432217e+18,
+  "train_loss": 0.9164466451226013,
+  "epoch": 1.0
+}

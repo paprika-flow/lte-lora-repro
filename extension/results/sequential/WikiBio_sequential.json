@@ -1,0 +1,916 @@
+{
+  "benchmark": "WikiBio",
+  "k": 3,
+  "results": [
+    {
+      "stream_size": 10,
+      "summary": {
+        "n": 10,
+        "edit_success": 0.9962962985038757,
+        "portability": null,
+        "locality": 0.655,
+        "details": {
+          "locality_Relation_Specificity_acc": 0.655,
+          "rewrite_acc": 0.9962962985038757
+        }
+      },
+      "records": [
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.25,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9629629850387573,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        }
+      ]
+    },
+    {
+      "stream_size": 100,
+      "summary": {
+        "n": 100,
+        "edit_success": 0.9977329421043396,
+        "portability": null,
+        "locality": 0.7020714285714286,
+        "details": {
+          "locality_Relation_Specificity_acc": 0.7020714285714286,
+          "rewrite_acc": 0.9977329421043396
+        }
+      },
+      "records": [
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9629629850387573,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.3333333333333333,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.75,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6666666666666666,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.7142857142857143,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6666666666666666,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8888888888888888,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6666666666666666,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9473684430122375,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8333333333333334,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6666666666666666,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9999999403953552,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.7777777777777778,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.75,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9999999403953552,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.75,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9000000357627869,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5714285714285714,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.75,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9999999403953552,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 0.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6666666666666666,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6666666666666666,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9999999403953552,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.3333333333333333,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.875,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.75,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.3333333333333333,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.75,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5714285714285714,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6666666666666666,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.3333333333333333,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.625,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.3333333333333333,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.3333333333333333,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.5,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.8333333333333334,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.6666666666666666,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.3333333333333333,
+          "locality_Relation_Specificity_retrieved_acc_1": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 1.0,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.75,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        },
+        {
+          "rewrite_acc": 0.9629629850387573,
+          "rewrite_retrieved_acc_1": 1.0,
+          "rewrite_retrieved_acc_k": 1.0,
+          "locality_Relation_Specificity_acc": 0.0,
+          "locality_Relation_Specificity_retrieved_acc_1": 1.0,
+          "locality_Relation_Specificity_retrieved_acc_k": 1.0
+        }
+      ]
+    }
+  ]
+}
